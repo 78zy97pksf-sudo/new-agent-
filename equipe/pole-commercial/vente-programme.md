@@ -34,6 +34,18 @@ dans ce dépôt public.
 > page. Écris-moi à la fin de la semaine 1 pour me dire comment ça s'est
 > passé. Comment m'as-tu connu ?
 
+## Relance à la semaine 4 (pour transformer un acheteur en client)
+
+Quatre semaines après l'envoi du PDF, un seul message, sans insister :
+
+> Hello ! Tu es à la moitié du programme : bravo pour ton badge « Cap des
+> 4 Semaines » ! Comment ça se passe ? Si tu veux que je t'aide pour la
+> suite, je te propose un bilan PUR HEALTH à Huy, ou un appel vidéo gratuit
+> si tu habites loin. Tu me dis ?
+
+On note la date d'achat dans le registre du Drive privé (code client, jamais
+de nom ici) pour savoir quand relancer.
+
 ## Ce qui reste à décider
 
 - Le mot à écrire (« PROGRAMME » par défaut).
