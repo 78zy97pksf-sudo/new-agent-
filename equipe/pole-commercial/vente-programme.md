@@ -19,7 +19,7 @@ Tout reste gratuit : pas de boutique en ligne, pas de commission.
 
 > Hello, merci pour ton message ! Le programme « Reprendre le sport en
 > 8 semaines », c'est un guide de 45 pages : 3 séances de 30 à 40 minutes par semaine à la maison,
-> avec juste une chaise et une bouteille d'eau. Il coûte 19,99 €.
+> avec une chaise sans roulettes, une bouteille d'eau et un tapis. Il coûte 19,99 €.
 > Avant de commencer, il y a un petit questionnaire santé au début : si tu as
 > un souci de santé, tu demandes d'abord l'avis de ton médecin.
 > Pour le recevoir, fais un virement de 19,99 € et dis-moi à quelle adresse mail
