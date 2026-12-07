@@ -34,6 +34,18 @@ dans ce dépôt public.
 > page. Écris-moi à la fin de la semaine 1 pour me dire comment ça s'est
 > passé. Comment m'as-tu connu ?
 
+## Relance à 48 h (la personne a écrit mais n'a pas encore payé)
+
+Deux jours après la réponse « PROGRAMME » (ou « BILAN »), si la personne n'a
+ni payé ni réservé, un seul message, sans insister :
+
+> Hello ! Je reviens vers toi pour le programme « Reprendre le sport en
+> 8 semaines ». Tu as une question avant de te lancer ? Si tu préfères en
+> parler, je te propose aussi un appel bilan gratuit. Dis-moi
+> ce qui t'arrange !
+
+Pas de deuxième relance : si la personne ne répond pas, on n'écrit plus.
+
 ## Relance à la semaine 4 (pour transformer un acheteur en client)
 
 Quatre semaines après l'envoi du PDF, un seul message, sans insister :
@@ -49,7 +61,5 @@ de nom ici) pour savoir quand relancer.
 ## Ce qui reste à décider
 
 - Le mot à écrire (« PROGRAMME » par défaut).
-- Une page sur le site : c'est le fil qui gère le site qui la prépare,
-  seulement si Simon le demande.
-- Un post pour l'annoncer : c'est l'équipe com qui le prépare et le fait
-  passer par ses contrôles.
+- La page du site existe depuis le 26 nov. (fil du site) ; l'annonce sur
+  les réseaux est sortie le 4 déc. (fil com).
