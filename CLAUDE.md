@@ -32,6 +32,15 @@ plusieurs spécialistes.
    contenu** le note d'abord à la place des clients visés
    (`equipe/pole-marketing/grille-qualite-contenu.md`).
 
+6. **Amélioration continue.** Chaque agent lit son carnet de leçons et
+   se contrôle avant de rendre (compétence `s-ameliorer`, préchargée). À
+   la fin de chaque travail, la conversation principale suit la
+   compétence `boucle-de-retour` (leçons, mise en forme PDF ou tableur,
+   journal de la page entreprise, PR). Le directeur fait la
+   `revue-des-agents` le premier lundi du mois. Pour les tâches qui
+   reviennent, suivre la recette `recette-…` qui correspond. Liste des
+   compétences : `equipe/ORGANIGRAMME.md`.
+
 ## Bon à savoir
 
 - Un agent ne peut pas lancer lui-même un autre agent : c'est la conversation

@@ -112,3 +112,43 @@ de faire le point de la semaine et choisit 3 améliorations au maximum ; la
 conversation principale confie ensuite chaque amélioration à l'agent
 indiqué. Les agents proposent, simo décide. Les chiffres et les noms de
 clients restent dans le Google Drive privé de simo, jamais dans le dépôt.
+
+## Compétences de l'équipe
+
+Une compétence est une méthode écrite que Claude suit pour un type de
+travail. Les compétences maison sont dans `.claude/skills/`.
+
+**Auto-amélioration (depuis le 7 décembre 2026)**
+
+| Compétence | Qui s'en sert | Ce qu'elle fait |
+|---|---|---|
+| `s-ameliorer` | Tous les agents (préchargée) | Lire son carnet de leçons avant de travailler, s'auto-contrôler avant de rendre, noter ce qu'on a appris |
+| `boucle-de-retour` | Conversation principale | À la fin de chaque travail : leçons dans les carnets, corrections de simo, mise en forme (PDF, tableur…), journal de la page entreprise, PR |
+| `revue-des-agents` | `directeur`, le premier lundi du mois | Graver dans les fiches les leçons confirmées, réparer outils et fichiers, alléger les carnets |
+| `creer-agent` | `directeur` | Créer ou réécrire une fiche d'agent |
+
+Les **carnets** sont dans le dossier privé du projet
+(`/mnt/project-files/pur-coaching/carnets/`), pas dans ce dépôt public :
+une leçon notée par un agent sert tout de suite dans toutes les
+conversations.
+
+**Recettes des tâches qui reviennent** (pour la conversation principale)
+
+| Recette | Pour |
+|---|---|
+| `recette-contenu` | Un post, un carrousel, une story ou une vidéo, jusqu'à Metricool |
+| `recette-nouveau-client` | Du premier message au rendez-vous et au paiement |
+| `recette-programme` | Un programme client ou à vendre, jusqu'au PDF |
+| `recette-vente-programme` | Vendre le programme en PDF, relance à la semaine 4 |
+| `recette-point-du-lundi` | Les routines du lundi et la revue des agents |
+
+**Compétences incluses dans Claude Pro (0 € de plus)**
+
+| Compétence | Lancée par | Pour |
+|---|---|---|
+| `marketing:performance-report`, `marketing:seo-audit`, `design:ux-copy` | `responsable-marque` | Bilan du mois, audit du site, textes des boutons |
+| `marketing:email-sequence`, `marketing:campaign-plan` | `developpeur-commercial` (et `chef-de-projet` pour un lancement) | Relances, plan de lancement |
+| `design:design-critique` | `graphiste` | Auto-critique d'un visuel important |
+| `marketing:brand-review` | `controleur-qualite` | Ton et charte d'un long texte important |
+| PDF, tableur, Word, présentation | Conversation principale | Programme, e-book, tableau de suivi, diaporama |
+| Recherche approfondie | Conversation principale, si simo la demande | Rapport long avec sources |
