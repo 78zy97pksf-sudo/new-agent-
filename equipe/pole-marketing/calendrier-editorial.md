@@ -174,43 +174,50 @@ routine du lundi 9/11.
 | jeu. 12/11 18:00 | Instagram | Reel 9:16 (10,8 s, vidéo IA, musique de l'équipe) | Communauté | VIDEO-IA-2 Dans ta tête / En vrai, épisode 2 : à la salle, tout le monde te regarde ; en vrai, chacun est dans sa bulle ; appel « qu'est-ce qui te bloque ? » en commentaire | « Dans ta tête, à la salle, tout le monde te regarde. » | programmé le 4/11 (id 417054504, nouvel id 423051280 le 10/11), étiquette IA ; jury 8,1/10, coach-securite 9/10 ; 1er commentaire ajouté le 10/11 (réponses 1, 2 ou 3) |
 | jeu. 12/11 18:00 | TikTok | Vidéo 9:16 (10,8 s, vidéo IA) | Communauté | VIDEO-IA-2 Même vidéo sur TikTok | « Dans ta tête : tous te regardent » | programmé le 4/11 (id 417054516, puis 421415110 le 9/11, puis 423051294 le 10/11 : passé de 19:00 à 18:00, meilleure heure TikTok du jeudi), étiquette IA, hashtags de simo, couverture à 1 s ; **test du 9/11** : la légende propose 3 réponses à choisir en commentaire (relevé le 16/11, objectif 5 commentaires) |
 
-## Semaine 7 (16 au 22 novembre) : série « Dans ta tête / En vrai »
+## Semaine 7 (16 au 22 novembre) : la série repart de zéro
 
-Images : `medias/semaine-2026-11-16/`. Le reste du lot est décidé par la
-routine du lundi 16/11. Places Metricool de novembre : 11 prises sur 20
-(avec le carrousel de la semaine 8 ; les brouillons comptent).
+simo a supprimé les vidéos IA de la série le 16/11 et demandé de la
+reprendre de zéro. L'ancien épisode 3 « agenda » et la vitrine du 21/11 ne
+sont jamais sortis.
 
-| Date | Réseau | Format | Pilier | Sujet | Accroche | Statut |
-|---|---|---|---|---|---|---|
-| jeu. 19/11 18:00 | Instagram | Reel 9:16 (10,4 s, vidéo IA, musique de l'équipe) | Communauté | VIDEO-IA-3 Dans ta tête / En vrai, épisode 3 : « J'ai pas le temps » ; dans ta tête, 2 h de sport par jour ; en vrai, 20 minutes comptent déjà ; question « tes 20 minutes, tu les mets quand ? » (1 matin, 2 midi, 3 soir) | « Pas le temps pour le sport ? » | **en brouillon depuis le 16/11** (id 430383684, avant 423145533) : simo a demandé de reprendre la série de zéro ; ne part pas |
-| jeu. 19/11 18:00 | TikTok | Vidéo 9:16 (10,4 s, vidéo IA) | Communauté | VIDEO-IA-3 Même vidéo sur TikTok | « Dans ta tête : 2 h par jour » | **en brouillon depuis le 16/11** (id 430383706, avant 423145551) ; ne part pas |
+| Date | Réseau | Format | Pilier | Sujet | Statut |
+|---|---|---|---|---|---|
+| jeu. 19/11 18:00 | Instagram + TikTok | Reel 9:16, motion design (IA), musique de l'équipe | Communauté | Nouvelle série « Dans ta tête / En vrai », épisode 1 « J'ai pas le temps » : 20 minutes, c'est 1,4 % de ta journée ; appel unique « Envoie cette vidéo à quelqu'un qui dit « J'ai pas le temps » » | **publié** (Instagram 432508951, TikTok 432508969) |
 
-L'épisode 3 n'étant pas sorti, sa promesse (« La semaine prochaine : ta
-séance de 20 minutes, prête à faire ») n'a pas été faite au public. La
-version « agenda » en motion design, livrée par le fil vidéo le 16/11 (jury
-8,0 ; coach-securite 9/10), n'est pas programmée. La vitrine « PUR COACHING
-en 20 secondes » du samedi 21/11 est suspendue.
+## Semaine 8 (23 au 29 novembre) : « Prêt à faire », faire tourner le compte
 
-Bilan du lundi 16/11 : `/mnt/project-files/pur-coaching/marketing/stats/2026-11-16-bilan-semaine.md`.
-Pas d'expérience cette semaine : rien ne sort tant que la nouvelle série
-n'est pas livrée.
+Ordre de simo du 21/11 : « faites tourner le compte afin d'obtenir un
+maximum de visibilité ». Heures choisies avec `getBestTimeToPostByNetwork` :
+le vendredi 10:00 est le meilleur créneau de la fin de semaine sur les deux
+réseaux (Instagram 6 734, TikTok 1 379). Images : `medias/semaine-2026-11-23/`.
+Places Metricool de novembre : 13 sur 20 ; 2 réservées à la vidéo du
+samedi.
 
-## Semaine 8 (23 au 29 novembre) : « Prêt à faire »
+| Date | Réseau | Format | Pilier | Sujet | Statut |
+|---|---|---|---|---|---|
+| mar. 24/11 18:00 | Instagram + TikTok | Carrousel 9 images faites par code (4:5 et 9:16) | Conseil | « Ta séance de 20 minutes, prête à faire » : 4 exercices, 3 niveaux chacun, dessins 3D ; appel unique « Enregistre ce post » | **programmé** (432038200, 432038222) ; coach-securite 9/10, jury 8,1, contrôle qualité OK, accord de simo le 17/11 |
+| jeu. 26/11 Instagram 10:00, TikTok 18:00 | Instagram + TikTok | Reel 9:16, motion design (IA) | Communauté | Série, épisode 2 « J'ai déjà essayé, j'arrête toujours » (dominos : une séance ratée n'efface pas les autres) ; appel unique « Envoie cette vidéo à quelqu'un qui dit « J'arrête toujours » » | **programmé** (Instagram 438341566, avant 432793088 ; TikTok 432793257) ; expérience du 23/11 : Instagram avancé à 10:00 ; vu et accepté par simo le 18/11, contrôle qualité OK |
+| ven. 27/11 10:00 | Instagram + TikTok | Carrousel 5 images (4:5 et 9:16) | Conseil + communauté | « Squat sur chaise : tu es à quel niveau ? » : l'exercice 1 de mardi, un niveau par page ; appel unique « réponds 1, 2 ou 3 en commentaire » | **abandonné** le 21/11 : jury 6,0/10 (mêmes images que mardi, 3 jours plus tôt ; originalité 4) ; coach-securite 9/10 |
+| sam. 28/11 10:00 | Instagram + TikTok (messages TikTok ouverts à tous, confirmé par simo le 26/11) | Reel 9:16, motion design (IA) | Offre | « Arrivée dans 5 lettres » (fil vidéo) : un GPS qui mène à Simon à Huy, le bilan PUR HEALTH en 4 étapes ; appel unique « Écris BILAN en message » ; couverture : photo HYROX Gent de Simon | **programmé** (Instagram 440669804, TikTok 442866304) ; jury 8,0, contrôle qualité OK, accord de simo le 24/11 ; réponse prête : `equipe/pole-commercial/reponse-bilan.md` |
+| jeu. 3/12 18:00 | Instagram + TikTok | Reel 9:16, motion design (IA) | Communauté | Série, épisode 3 « Je veux pas me faire mal » (fil vidéo) ; appel unique « Abonne-toi » pour l'épisode 4 « Je commence en janvier. », jeudi prochain (10/12) ; couverture : photo HYROX Gent de Simon | **publié puis retiré par simo** le 7/12 (« il ne me plaisait pas ») ; Instagram 447242191, TikTok 440669891 ; coach-securite 9/10, jury 7,7 + retouches, contrôle qualité OK, accord de simo le 24/11 ; reste à 18:00 (expérience du 26/11 : l'heure ne change rien) ; expérience du 30/11 : appel « Abonne-toi » en 1re ligne de la légende Instagram |
+| ven. 4/12 10:00 | Instagram + TikTok | Carrousel 6 pages (1080x1350 et 1080x1920) | Vente | Annonce du programme PDF « Reprendre le sport en 8 semaines » à 19,99 € (fil croissance) ; appel unique « Écris PROGRAMME en message » ; accroche « Par où commencer ? Tes 24 prochaines séances sont déjà écrites. » | **programmé** le 1/12 (Instagram 449564364 ; TikTok 449564411) ; coach-securite 8/10 + 4 corrections, jury 8,0, contrôle qualité OK, accord de simo le 1/12 |
+| mer. 9/12 19:00 | Instagram (story) | Story 9:16, image faite par code | Vente | Relance du carrousel du programme « Reprendre le sport en 8 semaines » (19,99 €) : « Tes 24 prochaines séances sont déjà écrites. » ; appel unique « Écris PROGRAMME en message » | **programmé** le 7/12 (Instagram 457332978) ; idée du fil croissance ; contrôle express du contrôleur qualité, 4 corrections faites |
+| jeu. 10/12 18:00 | Instagram + TikTok | Reel 9:16, motion design | Communauté | Série « Dans ta tête / En vrai », « Je commence en janvier. » (sans numéro à l'écran, choix de simo le 9/12, l'épisode 3 ayant été retiré) : commencer petit maintenant plutôt que tout d'un coup le 1er janvier ; appel unique « Écris BILAN en message » (« On fixe ensemble ton bilan. ») | **programmé** le 9/12 avec la version 3b refaite (montage calme, vraie photo HYROX de Simon, gain « On fixe ensemble ton bilan. », sans numéro d'épisode), après le « Oui, jeudi » de simo (Instagram 460779451, TikTok 460779470 ; coach-securite 8/10, jury 8,1, contrôle qualité OK après 1 correction) ; avant : brouillon du 7/12, v2c ; expérience du 7/12 : 1re ligne de la légende Instagram « Reprendre le sport en janvier : par où commencer ? » ; coach-securite 9/10, jury 7,8 + retouches, choix de simo « Garder + retouches » le 1/12, contrôle qualité OK ; simo peut demander un changement jusqu'au mercredi 9/12 |
+| dim. 13/12 19:00 | Instagram (story) | Story 9:16, image faite par code | Vente | « Et si c'était ta semaine 1 ? » : la semaine 1 du programme à cocher ; appel unique « Écris PROGRAMME en message » | **programmé** le 7/12 (Instagram 457333004) ; même contrôle que la story du 9/12 |
+| mar. 15/12 19:00 | Instagram (story) | Story 9:16, image faite par code | Offre | « Séance 1 · 20 min » : les mots de la vidéo du 10/12 (« Je commence en janvier. » / « En vrai : commence petit, un jour normal. ») ; appel unique « Écris BILAN en message » (« On fixe ensemble ton bilan. ») | **publié** (Instagram 467162107, 99 personnes touchées le 15/12) ; contrôle express du contrôleur qualité, 1 correction faite ; plan de la semaine de responsable-marque du 14/12 |
+| jeu. 17/12 18:00 | Instagram + TikTok | Reel 9:16 | Communauté | Vidéo HYROX de Simon ou épisode 5 de la série, au choix de simo (fil vidéo) ; expérience du 14/12 : Simon qui bouge, plein écran, dès 0,0 s | **pas sortie** : simo n'a pas répondu à la carte du fil vidéo (fichier HYROX jamais reçu) ; le test de la 1re seconde passe à la prochaine vidéo |
+| ven. 18/12 10:00 | Instagram | Carrousel 6 pages 1080x1350, images faites par code | Rassurer | « J'ai lâché au bout de 3 semaines. » : les 3 pièges de la semaine 3 et la réponse de Simon à chacun (PUR HEALTH, PUR TRACK, PUR GOLD) ; appel unique « Une question sur ta reprise ? Écris-la-moi en message : je te réponds. » | **reporté** : jury 7,4 (v1, photos déjà trop vues, prix « catalogue ») ; v2 prête (`semaine-2026-12-14/carrousel-lache/textes-v2.md`, `outils/build_v2.py`) mais il faut une photo neuve de Simon à la salle, jamais reçue ; à replacer quand elle arrive |
+| mar. 22/12 19:00 | Instagram (story) | Story 9:16, image faite par code | Offre | « Tu habites loin de Huy ? Ton suivi peut se faire de chez toi. » : PUR ONLINE en 3 étapes (appel vidéo de bilan gratuit, plan personnalisé, un point chaque semaine) ; appel unique « Écris BILAN en message » (« On fixe ensemble ton appel vidéo. ») | **programmé** le 21/12 (Instagram 477983334) ; contrôle express du contrôleur qualité OK ; plan de responsable-marque du 21/12 (simo absent : stories seulement) |
+| dim. 27/12 19:00 | Instagram (story) | Story 9:16, image faite par code | Vente | « Tu veux démarrer en janvier ? Tes 8 semaines sont déjà écrites. » : 3 dessins du programme jamais montrés (pont fessier, fente arrière, planche), 19,99 € ; appel unique « Écris PROGRAMME en message » | **programmé** le 21/12 (Instagram 477983341) ; contrôle express OK ; à passer en brouillon si simo dit non à l'offre d'appel de janvier (fil croissance) |
 
-Images : `medias/semaine-2026-11-23/`.
+Leçon du 21/11 (jury) : ne pas reprendre les images d'un carrousel dans un
+autre post de la même semaine, même découpées autrement. Les contenus où
+l'on voit Simon touchent bien plus de monde (213 à 3 555 personnes) que les
+carrousels de conseils (105 à 180).
 
-| Date | Réseau | Format | Pilier | Sujet | Accroche | Statut |
-|---|---|---|---|---|---|---|
-| mar. 24/11 18:00 | Instagram | Carrousel 4:5, 9 images faites par code | Conseil | IG20 « Ta séance de 20 minutes, prête à faire » : échauffement, 4 exercices au poids du corps avec une chaise et un mur, retour au calme ; appel unique « Enregistre ce post » | « Je n'ai pas le temps. » sur un agenda plein, une seule case allumée | **prêt, en brouillon dans Metricool** (id 430385796) : séance validée par coach-securite 9/10, images et légende 9/10, jury 8,0/10, contrôle qualité passé le 16/11 ; en attente de la réponse de simo (carte du 16/11) |
-| mar. 24/11 18:00 | TikTok | Carrousel photo 9:16, 9 images | Conseil | TT20 Même séance, textes plus courts | « Ta séance de 20 min, prête à faire. » | **prêt, en brouillon dans Metricool** (id 430385810), musique ajoutée par TikTok ; même attente |
-
-Le test « carrousel à 10 h » prévu le 2/11 est abandonné pour ce post : 18 h
-sur les deux réseaux (créneau fixe du mardi, la couverture montre
-18:00-18:20, écart minime entre 10 h et 18 h dans Metricool le mardi). La
-légende ne parle plus de l'épisode 3.
-
-Stories (à la main, par simo) : mardi et jeudi, partager le nouveau post ;
-vendredi, story avec lien vers le site.
+Ce que simo peut faire lui-même s'il en a envie (rien d'obligatoire,
+`fonctions-gratuites.md`) : partager chaque nouveau post en story, répondre
+aux commentaires dans l'heure après la sortie.
 
 Formats possibles : post carré, carrousel, Reel, story (Instagram) ;
 vidéo courte ou carrousel photo (TikTok).
