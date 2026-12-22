@@ -104,3 +104,17 @@ demande à simo.
 - Images : uniquement les photos de simo, des images libres de droits ou
   les éléments de Canva autorisés.
 - Partenariat ou produit offert : le signaler comme tel.
+
+## h) Simon parle en son nom (demande de simo du 22 décembre 2026)
+
+- Dans tout ce qui est publié (image, texte à l'écran, légende, story,
+  réponse à un message), on ne parle **jamais de Simon à la 3e personne**.
+  C'est Simon qui parle : « je », « moi », « mon ».
+  - Oui : « je te réponds sous 2 jours ouvrables », « Avec moi ».
+  - Non : « Simon te répond », « Avec Simon », « Séance avec Simon ».
+- Le prénom reste permis seulement comme **signature** : la pastille
+  « Simon · coach à Huy » sous sa photo, le nom en haut d'une bulle de
+  message, « Simon, coach à Huy » en fin de légende. Jamais comme sujet
+  d'une phrase.
+- Dans les fichiers internes (plans, notes, carnets), on peut continuer à
+  écrire « Simon ».
